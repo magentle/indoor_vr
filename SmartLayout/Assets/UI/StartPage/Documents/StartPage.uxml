@@ -1,0 +1,178 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/StartPageTheme.uss" />
+    <Style src="../Styles/StartPage.uss" />
+
+    <ui:VisualElement name="PageRoot" class="page-root">
+        <ui:VisualElement class="ambient ambient-left" />
+        <ui:VisualElement class="ambient ambient-right" />
+        <ui:VisualElement class="scan-grid" />
+
+        <ui:VisualElement class="page-content">
+            <ui:VisualElement class="top-bar">
+                <ui:VisualElement class="brand-block">
+                    <ui:VisualElement class="brand-mark">
+                        <ui:Label text="SL" class="brand-mark-text" />
+                    </ui:VisualElement>
+                    <ui:VisualElement>
+                        <ui:Label text="SMART LAYOUT XR" class="brand-title" />
+                        <ui:Label text="三维空间多人协同平台" class="brand-subtitle" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="top-actions">
+                    <ui:Button name="ConnectionButton" text="● 连接中" class="status-button" />
+                    <ui:Label name="CurrentUserLabel" text="访客" class="current-user" />
+                    <ui:Button name="AccountButton" text="登录" class="ghost-button compact-button" />
+                    <ui:Button name="SettingsButton" text="设置" class="ghost-button compact-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="main-layout">
+                <ui:ScrollView name="ContentScroll" class="content-scroll" mode="Vertical">
+                    <ui:VisualElement class="hero">
+                        <ui:Label text="VR × WEB × REAL-TIME" class="eyebrow" />
+                        <ui:Label text="扫描真实空间，\n共同设计未来布局" class="hero-title" />
+                        <ui:Label text="在网页端规划家具，在 VR 中沉浸交互。所有已登录用户可进入公共房间，并实时看到同一套共享布局。" class="hero-description" />
+                        <ui:VisualElement class="hero-actions">
+                            <ui:Button name="PrimaryEnterButton" text="进入 VR 协作空间  →" class="primary-button hero-button" />
+                            <ui:Button name="HeroRefreshButton" text="刷新公共房间" class="secondary-button hero-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="xr-line">
+                            <ui:VisualElement name="XrStatusDot" class="mini-dot" />
+                            <ui:Label name="XrStatusLabel" text="正在检测 XR 设备" class="muted-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="feature-grid">
+                        <ui:Button name="CollaborationCard" class="feature-card feature-card-active">
+                            <ui:Label text="01" class="feature-index" />
+                            <ui:Label text="多人协同房间" class="feature-title" />
+                            <ui:Label text="选择公共房间，进入同一空间共同调整家具布局。" class="feature-description" />
+                            <ui:Label text="实时同步  ·  已接入" class="feature-tag active-tag" />
+                        </ui:Button>
+                        <ui:Button name="VrCard" class="feature-card">
+                            <ui:Label text="02" class="feature-index" />
+                            <ui:Label text="VR 沉浸交互" class="feature-title" />
+                            <ui:Label text="通过手柄选择、移动和旋转房间中的共享家具。" class="feature-description" />
+                            <ui:Label text="OpenXR 设备检测" class="feature-tag" />
+                        </ui:Button>
+                        <ui:Button name="UploadCard" class="feature-card">
+                            <ui:Label text="03" class="feature-index" />
+                            <ui:Label text="扫描户型上传" class="feature-title" />
+                            <ui:Label text="上传自己的扫描模型，或从固定演示户型开始。" class="feature-description" />
+                            <ui:Label text="由 Web 管理  ·  V1 入口" class="feature-tag" />
+                        </ui:Button>
+                        <ui:Button name="FurnitureCard" class="feature-card">
+                            <ui:Label text="04" class="feature-index" />
+                            <ui:Label text="家具布局生成" class="feature-title" />
+                            <ui:Label text="从校园家具服务加载资产，并同步 Web 与 VR 布局。" class="feature-description" />
+                            <ui:Label text="服务端家具库  ·  V1 入口" class="feature-tag" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+
+                <ui:VisualElement name="RoomSection" class="room-panel" focusable="true">
+                    <ui:VisualElement class="panel-heading">
+                        <ui:VisualElement>
+                            <ui:Label text="公共协作房间" class="panel-title" />
+                            <ui:Label name="RoomSummaryLabel" text="登录后载入房间" class="panel-subtitle" />
+                        </ui:VisualElement>
+                        <ui:Button name="RefreshRoomsButton" text="↻" class="icon-button" tooltip="刷新房间" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="RoomLockedState" class="panel-state">
+                        <ui:Label text="🔒" class="state-icon" />
+                        <ui:Label text="登录后查看并加入公共房间" class="state-title" />
+                        <ui:Label text="房间中的家具布局由 Web 与 VR 端共同同步。" class="state-description" />
+                        <ui:Button name="PanelLoginButton" text="登录 / 注册" class="primary-button panel-button" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="RoomEmptyState" class="panel-state hidden">
+                        <ui:Label text="◇" class="state-icon" />
+                        <ui:Label text="当前没有可加入的房间" class="state-title" />
+                        <ui:Label text="可以先在 Web Planner 中使用扫描模型或固定示例创建房间。" class="state-description" />
+                    </ui:VisualElement>
+
+                    <ui:ListView name="RoomList" fixed-item-height="78" virtualization-method="FixedHeight" selection-type="None" class="room-list hidden" />
+
+                    <ui:VisualElement class="selected-room-card">
+                        <ui:Label text="当前选择" class="selected-caption" />
+                        <ui:Label name="SelectedRoomLabel" text="尚未选择房间" class="selected-room-name" />
+                        <ui:Label name="SelectedSceneLabel" text="选择上方房间后进入 VR 场景" class="selected-scene" />
+                    </ui:VisualElement>
+                    <ui:Button name="EnterSelectedRoomButton" text="进入所选房间" class="primary-button enter-room-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="bottom-bar">
+                <ui:Label name="ServerAddressLabel" text="SERVER  http://127.0.0.1:15005" class="bottom-label" />
+                <ui:Label text="Unity 2022 LTS  ·  FastAPI  ·  WebSocket" class="bottom-label" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="AuthOverlay" class="overlay hidden">
+            <ui:VisualElement class="modal auth-modal">
+                <ui:VisualElement class="modal-heading">
+                    <ui:VisualElement>
+                        <ui:Label text="连接协作空间" class="modal-title" />
+                        <ui:Label text="账户同时用于 Web Planner 与 VR 客户端" class="modal-subtitle" />
+                    </ui:VisualElement>
+                    <ui:Button name="AuthCloseButton" text="×" class="close-button" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="LoginForm">
+                    <ui:Label text="用户名或邮箱" class="field-label" />
+                    <ui:TextField name="LoginIdentifierField" class="text-field" />
+                    <ui:Label text="密码" class="field-label" />
+                    <ui:TextField name="LoginPasswordField" is-password-field="true" class="text-field" />
+                    <ui:Label name="LoginErrorLabel" class="form-error hidden" />
+                    <ui:Button name="LoginSubmitButton" text="登录并载入房间" class="primary-button modal-submit" />
+                    <ui:Button name="ShowRegisterButton" text="没有账户？创建新账户" class="link-button" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="RegisterForm" class="hidden">
+                    <ui:Label text="用户名" class="field-label" />
+                    <ui:TextField name="RegisterUsernameField" class="text-field" />
+                    <ui:Label text="邮箱" class="field-label" />
+                    <ui:TextField name="RegisterEmailField" class="text-field" />
+                    <ui:Label text="密码（至少 6 位）" class="field-label" />
+                    <ui:TextField name="RegisterPasswordField" is-password-field="true" class="text-field" />
+                    <ui:Label name="RegisterErrorLabel" class="form-error hidden" />
+                    <ui:Button name="RegisterSubmitButton" text="注册并继续" class="primary-button modal-submit" />
+                    <ui:Button name="ShowLoginButton" text="已有账户？返回登录" class="link-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="SettingsOverlay" class="overlay hidden">
+            <ui:VisualElement class="modal settings-modal">
+                <ui:VisualElement class="modal-heading">
+                    <ui:VisualElement>
+                        <ui:Label text="连接设置" class="modal-title" />
+                        <ui:Label text="修改后会重新检查服务器和当前登录状态" class="modal-subtitle" />
+                    </ui:VisualElement>
+                    <ui:Button name="SettingsCloseButton" text="×" class="close-button" />
+                </ui:VisualElement>
+                <ui:Label text="统一后端地址" class="field-label" />
+                <ui:TextField name="ServerUrlField" class="text-field" />
+                <ui:Label text="本机默认使用 127.0.0.1:15005；部署到校园网后填写实际服务器地址。" class="settings-hint" />
+                <ui:Button name="SaveSettingsButton" text="保存并重新连接" class="primary-button modal-submit" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="MessageOverlay" class="overlay hidden">
+            <ui:VisualElement class="modal message-modal">
+                <ui:Label name="MessageTitleLabel" text="提示" class="modal-title" />
+                <ui:Label name="MessageBodyLabel" class="message-body" />
+                <ui:Button name="MessageCloseButton" text="知道了" class="primary-button modal-submit" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="LoadingOverlay" class="loading-overlay hidden">
+            <ui:VisualElement class="loading-ring" />
+            <ui:Label name="LoadingLabel" text="正在处理…" class="loading-label" />
+        </ui:VisualElement>
+
+        <ui:Label name="ToastLabel" class="toast hidden" />
+    </ui:VisualElement>
+</ui:UXML>

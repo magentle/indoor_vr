@@ -1,0 +1,28 @@
+node_modules/
+.env
+deploy.env
+/external-tools/
+*.log
+.DS_Store
+
+# Python/runtime state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local application data and generated assets
+/uploads/
+/models/
+/cache/
+/backups/
+/test_output/
+/test_models/
+
+# Local tool configuration
+.codex/
+.claude/settings.local.json
+.mcp.json

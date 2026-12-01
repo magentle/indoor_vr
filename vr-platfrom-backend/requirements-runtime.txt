@@ -1,0 +1,17 @@
+# Human-maintained direct runtime dependencies. Release installs use the lock.
+fastapi
+uvicorn[standard]
+python-multipart
+celery[redis]
+redis
+sqlalchemy[asyncio]
+aiomysql
+pymysql
+python-jose[cryptography]
+passlib[bcrypt]
+trimesh
+vhacdx
+fast_simplification
+pydantic-settings
+python-dotenv
+httpx

@@ -1,0 +1,4 @@
+# Git for Windows runs the hooks in `.githooks/` through its bundled sh, which
+# chokes on CRLF (`#!/bin/sh\r`). Force LF in the working tree regardless of
+# the local `core.autocrlf` setting.
+.githooks/* text eol=lf

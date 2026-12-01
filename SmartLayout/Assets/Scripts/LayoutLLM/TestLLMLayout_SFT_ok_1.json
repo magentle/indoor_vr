@@ -1,0 +1,76 @@
+﻿{
+  "room_information": {
+    "room_size": [
+      1,
+      2,
+      3
+    ]
+  },
+  "prompt": "Add a black and grey double bed in front of a black wardrobe with hanging clothes. Add a black pendant lamp with a handle in front of a wardrobe.",
+  "objects_in_room": [
+    {
+      "object_name": "black and grey double bed",
+      "object_information": {
+        "super_category": "Bed",
+        "category": "King-size Bed",
+        "style": "Modern",
+        "themes": "",
+        "material": "Composite Board",
+        "theme": "Lines"
+      },
+      "bb_box": [],
+      "position": [
+        -0.21,
+        0.0,
+        -0.06
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "12cdb4e6-4b67-4d54-aac9-a2813fcf0155"
+    },
+    {
+      "object_name": "black wardrobe with hanging clothes",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Wardrobe",
+        "style": "Modern",
+        "themes": "",
+        "material": "Composite Board",
+        "theme": "Lines"
+      },
+      "bb_box": [],
+      "position": [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "64d5884c-7fa0-4f81-ac48-4d9f91585748"
+    },
+    {
+      "object_name": "black pendant lamp with a handle",
+      "object_information": {
+        "super_category": "Lighting",
+        "category": "Pendant Lamp",
+        "style": "Industrial",
+        "themes": "",
+        "material": "Metal",
+        "theme": "Wrought Iron"
+      },
+      "bb_box": [],
+      "position": [
+        0.3,
+        2.03,
+        -0.42
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "88bab778-aa61-4ae3-9fac-b7ff21d7a626"
+    }
+  ],
+  "adjacency": {
+    "object_name": "<this is a string array,each string value is furniture's name>",
+    "adjacency_matrix": "<This is an adjacency matrix for a two-dimensional array. Please fill this adjacency matrix with prompt and furniture, where adjacent is 1 and non adjacent is 0>"
+  }
+}

@@ -1,0 +1,309 @@
+﻿{
+  "room_information": {
+    "room_size": [
+      1,
+      2,
+      3
+    ]
+  },
+  "prompt": "",
+  "objects_in_room": [
+    {
+      "object_name": "a blue wardrobe with doors and drawers",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Wardrobe",
+        "style": "American Country",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood"
+      },
+      "position": [-1.5, 0.0, 0.05],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "641767c4-11cc-4a5c-ad87-e392ce092ee5"
+    },
+    {
+      "object_name": "a blue and gray double bed",
+      "object_information": {
+        "super_category": "Bed",
+        "category": "King-size Bed",
+        "style": "Industrial",
+        "theme": "Striped Grid",
+        "material": "Plywood"
+      },
+      "position": [1.5, 0.0, 0.0],
+      "rotation": "-x",
+      "scale": [],
+      "model_id": "1c2a2b53-fed2-49f7-b0ae-f40028fd1c44"
+    },
+    {
+      "object_name": "a nightstand with books and a bird",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Modern",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood"
+      },
+      "position": [1.5, 0.0, 0.5],
+      "rotation": "-x",
+      "scale": [],
+      "model_id": "a8affecd-7ecb-49ac-998a-fad79a84fd5f"
+    },
+    {
+      "object_name": "a nightstand with books and a bird_1",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Modern",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood"
+      },
+      "position": [-1.5, 0.0, 0.5],
+      "rotation": "+x",
+      "scale": [],
+      "model_id": "a8affecd-7ecb-49ac-998a-fad79a84fd5f"
+    },
+    {
+      "object_name": "a blue and purple lounge chair with a purple cushion",
+      "object_information": {
+        "super_category": "Chair",
+        "category": "Lounge Chair / Cafe Chair / Office Chair",
+        "style": "Mediterranean",
+        "theme": "Floral",
+        "material": "Rough Cloth"
+      },
+      "position": [-1.0, 0.0, 1.5],
+      "rotation": "-z",
+      "scale": [],
+      "model_id": "efc0ad60-ff78-43c4-b824-f347c3f2cbad"
+    },
+    {
+      "object_name": "a pendant lamp with six hanging shades",
+      "object_information": {
+        "super_category": "Lighting",
+        "category": "Pendant Lamp",
+        "style": "Modern",
+        "theme": null,
+        "material": null
+      },
+      "position": [1.0, 1.5, 1.5],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "cf7b801c-9f8e-4ed3-85b8-f73175315728"
+    }
+  ],
+  "adjacency": {
+    "object_name": "<this is a string array,each string value is furniture's name>",
+    "adjacency_matrix": "<This is an adjacency matrix for a two-dimensional array. Please fill this adjacency matrix with prompt and furniture, where adjacent is 1 and non adjacent is 0>"
+  },
+  "matched_layout_in_database": {
+    "input": "In the room, the blue wardrobe is positioned at the top, the blue and gray double bed is centrally located with the headboard against the bottom, the two nightstands with books and a bird are placed on either side of the bed, the blue and purple lounge chair with a purple cushion is closely right of the bed, and the pendant lamp with six hanging shades is directly above the bed.",
+    "output": "a blue wardrobe with doors and drawers,category:Wardrobe,position:<1.39,0.0,0.05>,rotation:<+z>\na blue and gray double bed,category:King-size Bed,position:<1.33,0.0,1.75>,rotation:<-x>\na nightstand with books and a bird,category:Nightstand,position:<2.35,0.0,2.97>,rotation:<-x>\na blue and purple lounge chair with a purple cushion,category:Lounge Chair / Cafe Chair / Office Chair,position:<1.0,0.0,3.43>,rotation:<-z>\na pendant lamp with six hanging shades,category:Pendant Lamp,position:<1.21,1.56,1.77>,rotation:<+z>",
+    "models_info": [
+      {
+        "model_id": "641767c4-11cc-4a5c-ad87-e392ce092ee5",
+        "super-category": "Cabinet/Shelf/Desk",
+        "category": "Wardrobe",
+        "style": "American Country",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood",
+        "chatgpt_caption": "a blue wardrobe with doors and drawers",
+        "bbox": {
+          "min": [
+            -1.08,
+            0.0,
+            -0.3
+          ],
+          "max": [
+            1.08,
+            2.44,
+            0.3
+          ]
+        },
+        "pos": [
+          1.39,
+          0.0,
+          0.05
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "model_id": "1c2a2b53-fed2-49f7-b0ae-f40028fd1c44",
+        "super-category": "Bed",
+        "category": "King-size Bed",
+        "style": "Industrial",
+        "theme": "Striped Grid",
+        "material": "Plywood",
+        "chatgpt_caption": "a blue and gray double bed",
+        "bbox": {
+          "min": [
+            -0.94,
+            0.0,
+            -1.15
+          ],
+          "max": [
+            0.94,
+            1.47,
+            1.15
+          ]
+        },
+        "pos": [
+          1.33,
+          0.0,
+          1.75
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "model_id": "a8affecd-7ecb-49ac-998a-fad79a84fd5f",
+        "super-category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Modern",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood",
+        "chatgpt_caption": "a nightstand with books and a bird",
+        "bbox": {
+          "min": [
+            -0.26,
+            -0.0,
+            -0.22
+          ],
+          "max": [
+            0.26,
+            0.8,
+            0.22
+          ]
+        },
+        "pos": [
+          2.35,
+          0.0,
+          2.97
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "model_id": "a8affecd-7ecb-49ac-998a-fad79a84fd5f",
+        "super-category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Modern",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood",
+        "chatgpt_caption": "a nightstand with books and a bird_1",
+        "bbox": {
+          "min": [
+            -0.26,
+            -0.0,
+            -0.22
+          ],
+          "max": [
+            0.26,
+            0.8,
+            0.22
+          ]
+        },
+        "pos": [
+          2.35,
+          0.0,
+          2.97
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "model_id": "efc0ad60-ff78-43c4-b824-f347c3f2cbad",
+        "super-category": "Chair",
+        "category": "Lounge Chair / Cafe Chair / Office Chair",
+        "style": "Mediterranean",
+        "theme": "Floral",
+        "material": "Rough Cloth",
+        "chatgpt_caption": "a blue and purple lounge chair with a purple cushion",
+        "bbox": {
+          "min": [
+            -0.31,
+            0.0,
+            -0.3
+          ],
+          "max": [
+            0.3,
+            0.99,
+            0.3
+          ]
+        },
+        "pos": [
+          1.0,
+          0.0,
+          3.43
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "model_id": "cf7b801c-9f8e-4ed3-85b8-f73175315728",
+        "super-category": "Lighting",
+        "category": "Pendant Lamp",
+        "style": "Modern",
+        "theme": null,
+        "material": null,
+        "chatgpt_caption": "a pendant lamp with six hanging shades",
+        "bbox": {
+          "min": [
+            -0.37,
+            0.0,
+            -0.34
+          ],
+          "max": [
+            0.37,
+            1.04,
+            0.35
+          ]
+        },
+        "pos": [
+          1.21,
+          1.56,
+          1.77
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "category_contains": [
+      "Wardrobe",
+      "King-size Bed",
+      "Nightstand",
+      "Nightstand",
+      "Lounge Chair / Cafe Chair / Office Chair",
+      "Pendant Lamp"
+    ],
+    "furniture_contains": [
+      "a blue wardrobe with doors and drawers",
+      "a blue and gray double bed",
+      "a nightstand with books and a bird",
+      "a nightstand with books and a bird",
+      "a blue and purple lounge chair with a purple cushion",
+      "a pendant lamp with six hanging shades"
+    ],
+    "category_entity_name": "wardrobe,king-size bed,nightstand,nightstand,lounge chair / cafe chair / office chair,pendant lamp"
+  }
+}

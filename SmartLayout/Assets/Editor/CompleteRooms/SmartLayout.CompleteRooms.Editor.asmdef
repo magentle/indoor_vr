@@ -1,0 +1,6 @@
+{
+  "name": "SmartLayout.CompleteRooms.Editor",
+  "references": ["glTFast", "glTFast.Export"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

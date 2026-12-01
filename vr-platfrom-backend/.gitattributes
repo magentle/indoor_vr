@@ -1,0 +1,4 @@
+# 模型文件按普通 git 对象存储，不再使用 Git LFS。
+# 原因：服务器端 LFS 上传地址指向已下线的 172.31.227.58:3000，
+# 导致 /info/lfs/objects 的 PUT 请求永久挂起，模型始终无法上传。
+planner/public/assets/models/*.glb binary

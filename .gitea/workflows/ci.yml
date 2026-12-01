@@ -1,0 +1,108 @@
+# Gitea Actions —— 语法与 GitHub Actions 兼容，由服务端的 act_runner 执行。
+# 工作流必须放在仓库根目录的 `.gitea/workflows/` 下才会被发现。
+#
+# 覆盖范围
+#   manifest-guard  护栏：data/demo_furniture_manifest.json 必须逐字段等于
+#                   对 planner/public/assets/models/*.glb 的现场重建结果。
+#                   只装 pytest，所以即使重依赖（trimesh/vhacdx）在本机装不上，
+#                   这条仍然给出有效信号。这是唯一能拦住"GLB 重导出后
+#                   manifest 没重建 -> 隐藏/拖动/删除三条链路静默失效"的检查。
+#   backend-tests   后端全量 pytest。测试自带 sqlite + tmp_path 夹具，
+#                   不需要 MySQL，也不 import trimesh/vhacdx（均为函数内惰性导入）。
+#   frontend-tests  planner 的 vitest 单元测试。
+#
+# 不在此列
+#   Unity 客户端需要 Unity 授权与图形环境，请在本地跑：
+#     在 SmartLayout 下运行 .\run-tests.ps1 -UnityPath <Unity.exe>。
+#   `npx tsc --noEmit` 目前有 3 个既有的 TS6133（未使用变量）而失败，
+#   修掉之后可以按 backend-tests 的写法补一个 typecheck 步骤。
+#
+# 离线 / 自建 runner 提示
+#   下面用的是标准 actions/*，Gitea 默认把 `actions/` 映射到 gitea.com/actions/。
+#   若 runner 连不上外网或没装 docker，可改成 `runs-on: self-hosted`，
+#   并删掉 setup-python/setup-node 两步，直接用 runner 镜像自带的 python3 / node。
+#
+# ⚠ 当前状态（2026-10-29）：本工作流只在手动触发时运行。
+#
+#   截至该日期，Gitea 服务端没有任何带 `ubuntu-latest` 标签的 act_runner，
+#   三个 job 全部停在 "Waiting to run" 直到被取消（job 页 tooltip：
+#   "No matching online runner with label: ubuntu-latest"），每个提交都因此
+#   挂上三个红叉 —— 那是基础设施状态，不是代码信号，只会污染提交历史。
+#   同一批检查在本地实跑是全绿的（--check exit 0 / pytest 72 passed /
+#   vitest 69 passed），所以先关掉 push 触发，等 runner 就绪再打开。
+#
+#   恢复 push 触发的条件（满足任一即可）：
+#     a) 服务端注册带 `ubuntu-latest` 标签的 runner（Docker 模式 act_runner 默认就有）；
+#     b) 改跑自建 runner：把下面三处 `runs-on` 改成实际标签（如 self-hosted），
+#        并按需去掉 setup-python / setup-node（runner 自带运行时）。
+#   然后把 `on:` 恢复为 [push, pull_request, workflow_dispatch]。
+#   runner 就绪前，同一条护栏由本地 .githooks/pre-commit 拦截（约 3 秒）。
+name: CI
+
+on:
+  workflow_dispatch:
+
+jobs:
+  # ---------------------------------------------------------------- 护栏
+  manifest-guard:
+    name: 护栏 · manifest 必须等于 GLB 现场重建
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 安装 pytest
+        run: python -m pip install --quiet "pytest>=8.0"
+
+      - name: 校验 manifest 与 GLB 一致
+        working-directory: vr-platfrom-backend
+        run: python scripts/build_demo_furniture_manifest.py --check
+
+      - name: 清单回归用例
+        working-directory: vr-platfrom-backend
+        run: python -m pytest -q tests/test_demo_furniture_manifest.py
+
+  # ------------------------------------------------------- 后端全量测试
+  backend-tests:
+    name: 后端 · pytest
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vr-platfrom-backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: 运行测试
+        run: python -m pytest -q --ignore=tests/e2e_test.py
+
+  # ------------------------------------------------------- 前端单元测试
+  frontend-tests:
+    name: 前端 · vitest
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vr-platfrom-backend/planner
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 运行测试
+        run: npm test

@@ -1,0 +1,4 @@
+.page-root {
+    background-color: rgb(5, 11, 23);
+    color: rgb(237, 247, 255);
+}

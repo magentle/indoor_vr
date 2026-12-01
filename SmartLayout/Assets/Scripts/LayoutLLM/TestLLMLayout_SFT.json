@@ -1,0 +1,217 @@
+﻿{
+  "room_information": {
+    "room_size": [
+      1,
+      2,
+      3
+    ]
+  },
+  "prompt": "",
+  "objects_in_room": [
+    {
+      "object_name": "a grey wardrobe with drawers",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Wardrobe",
+        "style": "Korean",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood"
+      },
+      "bb_box": [],
+      "position": [
+        3.68,
+        0.0,
+        2.61
+      ],
+      "rotation": "-z",
+      "scale": [],
+      "model_id": "08033850-ac78-475d-a588-54a9ae21d711"
+    },
+    {
+      "object_name": "a wooden nightstand with drawers",
+      "object_information": {
+        "super_category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Japanese",
+        "theme": "Smooth Net",
+        "material": "Solid Wood"
+      },
+      "bb_box": [],
+      "position": [
+        4.37,
+        0.0,
+        1.63
+      ],
+      "rotation": "-x",
+      "scale": [],
+      "model_id": "bb9598e5-69bc-46e9-90c6-c6fb93f96ed1"
+    },
+    {
+      "object_name": "a grey desk with two drawers",
+      "object_information": {
+        "super_category": "Table",
+        "category": "Desk",
+        "style": "Minimalist",
+        "theme": "Smooth Net",
+        "material": "Composite Board"
+      },
+      "bb_box": [],
+      "position": [
+        4.23,
+        0.0,
+        -1.02
+      ],
+      "rotation": "-x",
+      "scale": [],
+      "model_id": "3b98997c-021e-4840-994d-81512494b4cc"
+    },
+    {
+      "object_name": "a blue and white double bed with bedding and pillows",
+      "object_information": {
+        "super_category": "Bed",
+        "category": "King-size Bed",
+        "style": "Southeast Asia",
+        "theme": "Lines",
+        "material": "Cloth"
+      },
+      "bb_box": [],
+      "position": [
+        3.34,
+        0.0,
+        0.56
+      ],
+      "rotation": "-z",
+      "scale": [],
+      "model_id": "401aa29f-6dbe-41f6-b91d-9c7bf5af9dd8"
+    },
+    {
+      "object_name": "a grey dining chair",
+      "object_information": {
+        "super_category": "Chair",
+        "category": "Dining Chair",
+        "style": "Minimalist",
+        "theme": "Smooth Net",
+        "material": "Composite Board"
+      },
+      "bb_box": [],
+      "position": [
+        3.66,
+        0.0,
+        -0.89
+      ],
+      "rotation": "+x",
+      "scale": [],
+      "model_id": "8a737f44-4f63-4fcb-ab50-ea429b04deae"
+    }
+  ],
+  "adjacency": {
+    "object_name": "<this is a string array,each string value is furniture's name>",
+    "adjacency_matrix": "<This is an adjacency matrix for a two-dimensional array. Please fill this adjacency matrix with prompt and furniture, where adjacent is 1 and non adjacent is 0>"
+  },
+  "matched_layout_in_database": {
+    "input": "The grey wardrobe is located to the right of the blue and white double bed, with the wooden nightstand closely to the left of the bed, and the grey desk positioned in front of the bed, while the grey dining chair is situated closely in front of the desk.",
+    "output": "a grey wardrobe with drawers,category:Wardrobe,position:<3.68,0.0,2.61>,rotation:<-z>\na wooden nightstand with drawers,category:Nightstand,position:<4.37,0.0,1.63>,rotation:<-x>\na grey desk with two drawers,category:Desk,position:<4.23,0.0,-1.02>,rotation:<-x>\na blue and white double bed with bedding and pillows,category:King-size Bed,position:<3.34,0.0,0.56>,rotation:<-z>\na grey dining chair,category:Dining Chair,position:<3.66,0.0,-0.89>,rotation:<+x>",
+    "models_info": [
+      {
+        "model_id": "08033850-ac78-475d-a588-54a9ae21d711",
+        "super-category": "Cabinet/Shelf/Desk",
+        "category": "Wardrobe",
+        "style": "Korean",
+        "theme": "Wooden Vertical Texture",
+        "material": "Wood",
+        "blip_caption": "a 3d image of a grey wardrobe with drawers",
+        "msft_caption": "a white cabinet with silver handles",
+        "objfeat_vq_indices": [
+          31,
+          10,
+          39,
+          59
+        ],
+        "chatgpt_caption": "a grey wardrobe with drawers"
+      },
+      {
+        "model_id": "bb9598e5-69bc-46e9-90c6-c6fb93f96ed1",
+        "super-category": "Cabinet/Shelf/Desk",
+        "category": "Nightstand",
+        "style": "Japanese",
+        "theme": "Smooth Net",
+        "material": "Solid Wood",
+        "blip_caption": "a small nightstand with drawers and a wooden base",
+        "msft_caption": "a wooden nightstand with a drawer",
+        "objfeat_vq_indices": [
+          7,
+          24,
+          63,
+          51
+        ],
+        "chatgpt_caption": "a wooden nightstand with drawers"
+      },
+      {
+        "model_id": "3b98997c-021e-4840-994d-81512494b4cc",
+        "super-category": "Table",
+        "category": "Desk",
+        "style": "Minimalist",
+        "theme": "Smooth Net",
+        "material": "Composite Board",
+        "blip_caption": "a grey desk with two drawers on it",
+        "msft_caption": "a white desk with two drawers",
+        "objfeat_vq_indices": [
+          48,
+          20,
+          55,
+          35
+        ],
+        "chatgpt_caption": "a grey desk with two drawers"
+      },
+      {
+        "model_id": "401aa29f-6dbe-41f6-b91d-9c7bf5af9dd8",
+        "super-category": "Bed",
+        "category": "King-size Bed",
+        "style": "Southeast Asia",
+        "theme": "Lines",
+        "material": "Cloth",
+        "blip_caption": "a bed with blue and white bedding and pillows",
+        "msft_caption": "a bed with a flag on it",
+        "objfeat_vq_indices": [
+          39,
+          45,
+          15,
+          11
+        ],
+        "chatgpt_caption": "a blue and white double bed with bedding and pillows"
+      },
+      {
+        "model_id": "8a737f44-4f63-4fcb-ab50-ea429b04deae",
+        "super-category": "Chair",
+        "category": "Dining Chair",
+        "style": "Minimalist",
+        "theme": "Smooth Net",
+        "material": "Composite Board",
+        "blip_caption": "eames dsw chair - grey",
+        "msft_caption": "a white chair with wooden legs",
+        "objfeat_vq_indices": [
+          44,
+          25,
+          48,
+          44
+        ],
+        "chatgpt_caption": "a grey dining chair"
+      }
+    ],
+    "category_contains": [
+      "Wardrobe",
+      "Nightstand",
+      "Desk",
+      "King-size Bed",
+      "Dining Chair"
+    ],
+    "furniture_contains": [
+      "a grey wardrobe with drawers",
+      "a wooden nightstand with drawers",
+      "a grey desk with two drawers",
+      "a blue and white double bed with bedding and pillows",
+      "a grey dining chair"
+    ],
+    "category_entity_name": "wardrobe,nightstand,desk,king-size bed,dining chair"
+  }
+}

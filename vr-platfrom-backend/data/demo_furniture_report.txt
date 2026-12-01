@@ -1,0 +1,50 @@
+Basement_props           units= 93 structural= 94 attachedParts=  0 fixtureParts=  0 unknown=  3 nodes=194 shell=15.00x5.84x10.50
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Bathroom_downstairs      units= 32 structural= 58 attachedParts=  2 fixtureParts=  0 unknown=  3 nodes=97 shell=6.25x3.50x6.12
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Bathroom_upstairs        units= 53 structural= 60 attachedParts=  2 fixtureParts=  0 unknown=  3 nodes=120 shell=6.47x3.01x4.44
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Bedroom_girl             units= 92 structural= 44 attachedParts=  2 fixtureParts=  1 unknown= 15 nodes=156 shell=6.35x3.50x6.32
+      unknown: Drawer_A_L, Drawer_A_R, Drawer_B_L, Drawer_B_R, Drawer_C_L, Drawer_C_R, RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Bedroom_master           units= 64 structural= 67 attachedParts=  2 fixtureParts=  4 unknown=  3 nodes=142 shell=6.35x3.50x6.40
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+BIGROOM                  units=  9 structural= 42 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=60 shell=6.12x3.50x6.12
+Dining_room              units= 60 structural= 70 attachedParts=  2 fixtureParts=  2 unknown=  3 nodes=139 shell=6.34x3.50x6.42
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Guest_room               units= 48 structural= 48 attachedParts=  0 fixtureParts=  3 unknown=  3 nodes=106 shell=6.34x3.50x6.32
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Guest_room_closet        units= 36 structural= 14 attachedParts=  0 fixtureParts=  0 unknown=  3 nodes=57 shell=3.43x3.02x3.33
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+GuestRoomBox             units= 38 structural= 26 attachedParts=  0 fixtureParts=  0 unknown=  1 nodes=89 shell=6.12x3.00x6.10
+      unknown: Guest_room (1)
+Hallway_closetA          units= 12 structural=  1 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=21 shell=2.56x2.49x0.61
+Hallway_closetB          units= 11 structural=  2 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=21 shell=2.56x1.93x0.61
+Hallway_downstairs       units= 74 structural=181 attachedParts=  0 fixtureParts= 12 unknown=  3 nodes=274 shell=12.60x6.30x12.27
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Hallway_upstairs         units= 88 structural=148 attachedParts=  0 fixtureParts=  8 unknown=  3 nodes=251 shell=12.44x3.50x12.35
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Hotel_compact            units=  0 structural= 48 attachedParts=  0 fixtureParts=  0 unknown=  5 nodes=53 shell=4.20x3.00x6.40
+      unknown: Partition_Bath_Back, Partition_Bath_Side, Partition_Bath_Side.001, __RoomFrameMax, __RoomFrameMin
+Hotel_standard           units=  0 structural= 27 attachedParts=  0 fixtureParts=  0 unknown=  2 nodes=29 shell=6.00x2.96x5.40
+      unknown: __RoomFrameMax, __RoomFrameMin
+Hotel_suite              units=  0 structural= 50 attachedParts=  0 fixtureParts=  0 unknown=  6 nodes=56 shell=6.40x3.00x8.00
+      unknown: Partition_Bath_Back, Partition_Bath_Side, Partition_Bath_Side.001, Partition_Suite_Privacy, __RoomFrameMax, __RoomFrameMin
+Hotel_twin               units=  0 structural= 48 attachedParts=  0 fixtureParts=  0 unknown=  5 nodes=53 shell=5.40x3.00x6.60
+      unknown: Partition_Bath_Back, Partition_Bath_Side, Partition_Bath_Side.001, __RoomFrameMax, __RoomFrameMin
+Kitchen                  units= 82 structural=121 attachedParts=  3 fixtureParts=  0 unknown=  4 nodes=211 shell=6.43x3.50x6.36
+      unknown: Beer_set_A, RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Laundry_room             units= 46 structural= 64 attachedParts=  0 fixtureParts=  0 unknown=  3 nodes=117 shell=6.90x3.00x3.33
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Living_room              units= 45 structural= 59 attachedParts=  0 fixtureParts=  7 unknown=  3 nodes=118 shell=12.12x3.50x7.02
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Office                   units=103 structural= 67 attachedParts=  0 fixtureParts=  3 unknown= 12 nodes=189 shell=6.35x3.50x6.40
+      unknown: Drawer_A, Drawer_A_L, Drawer_A_R, Drawer_B, Drawer_B_L, Drawer_B_R, Drawer_C, Drawer_C_L, Drawer_C_R, RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+Office_closetA           units= 17 structural=  1 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=19 shell=2.43x2.04x0.77
+Office_closetB           units= 17 structural=  1 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=27 shell=2.76x2.28x0.65
+RoomBox                  units=  6 structural= 11 attachedParts=  0 fixtureParts=  0 unknown=  0 nodes=39 shell=30.66x8.91x9.99
+TV_room                  units= 48 structural= 88 attachedParts=  2 fixtureParts=  7 unknown=  3 nodes=150 shell=6.73x3.50x9.37
+      unknown: RoomInteriorFill, __RoomFrameMax, __RoomFrameMin
+
+id uniqueness: OK
+node path uniqueness: OK
+TOTAL editable units: 1074 across 26 rooms

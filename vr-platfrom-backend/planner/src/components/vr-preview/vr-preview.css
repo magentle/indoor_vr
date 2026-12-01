@@ -1,0 +1,142 @@
+.vr-preview { --vrp-mint: #bcebdc; --vrp-panel: #172d32; position: relative; isolation: isolate; width: 100%; height: 100%; min-height: 100%; overflow: auto; color: #edfaf5; background: #d9ded7; font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; }
+.vr-preview * { box-sizing: border-box; }
+.vr-preview button, .vr-preview a { -webkit-tap-highlight-color: transparent; }
+.vr-preview button { font: inherit; cursor: pointer; border: 1px solid #55706f; border-radius: 18px; color: inherit; background: #233c40; transition: background .16s ease, border-color .16s ease, box-shadow .16s ease; }
+.vr-preview button:hover:not(:disabled) { background: #365953; border-color: #c4f6e6; box-shadow: 0 0 0 3px #bcebdc30; }
+.vr-preview button:focus-visible, .vr-preview a:focus-visible { outline: 4px solid #d8fff2; outline-offset: 5px; }
+.vr-preview button:active:not(:disabled) { box-shadow: inset 0 0 0 2px #d3ffee; }
+.vr-preview button:disabled { opacity: .35; cursor: default; }
+.vr-preview a { color: inherit; text-decoration: none; }
+.vr-preview h1, .vr-preview p { margin: 0; }
+.vr-preview h1:focus { outline: none; }
+.vrp-environment { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: linear-gradient(105deg, #bccbc3, #e6e7dc 55%, #c9d1c7); }
+.vrp-environment::before { content: ''; position: absolute; width: 25%; height: 70%; left: 0; top: 0; background: #acbdb4; clip-path: polygon(0 0, 100% 0, 100% 83%, 0 100%); }
+.vrp-window { position: absolute; right: 6%; top: 12%; width: 23%; height: 40%; background: linear-gradient(150deg, #f6f6e9, #e1ebdf); border: 14px solid #f1f0e5; box-shadow: -12px 10px 0 #adb8ae, 0 0 70px #fff7d855; transform: skewY(-3deg); }
+.vrp-window::before, .vrp-window::after { content: ''; position: absolute; background: #eeeede; }
+.vrp-window::before { width: 8px; height: 100%; left: 50%; }
+.vrp-window::after { width: 100%; height: 8px; top: 50%; }
+.vrp-light { position: absolute; right: 0; top: 37%; width: 60%; height: 60%; background: #fff6d645; clip-path: polygon(47% 0, 90% 0, 100% 100%, 0 100%); }
+.vrp-floor { position: absolute; inset: 66% -20% -25%; background: repeating-linear-gradient(90deg, transparent 0 170px, #9cac9f33 171px 173px), linear-gradient(#b8c7ba, #d0d7c8); transform: perspective(600px) rotateX(44deg); border-top: 2px solid #a2b2a655; }
+.vrp-room-line { position: absolute; left: 25%; height: 58%; width: 1px; background: #829c9025; }
+.vrp-plant { position: absolute; left: 8%; bottom: 18%; width: 110px; height: 230px; opacity: .7; }
+.vrp-plant i { position: absolute; bottom: 60px; left: 46px; height: 130px; width: 30px; border-radius: 90% 0 90% 0; background: #668974; transform: rotate(-35deg); transform-origin: bottom; }
+.vrp-plant i:nth-child(2) { transform: rotate(20deg); height: 160px; background: #7f9c78; }
+.vrp-plant i:nth-child(3) { transform: rotate(52deg); height: 105px; }
+.vrp-plant span { position: absolute; bottom: 0; left: 20px; width: 78px; height: 70px; background: linear-gradient(90deg, #a4b4a3, #e1e6d4); border-radius: 5px 5px 30px 30px; }
+.vrp-bench { position: absolute; right: -35px; bottom: 19%; width: 235px; height: 95px; background: #96ad9d; border-radius: 30px 0 0 6px; transform: skewY(-4deg); box-shadow: 0 16px 0 #758e7c, 0 26px 32px #566b5c22; }
+.vrp-preview-bar { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 4.2%; color: #304b44; }
+.vrp-brand { display: flex; gap: 11px; align-items: center; font-size: 18px; font-weight: 650; }
+.vrp-brand b { font-weight: 400; opacity: .6; }
+.vrp-version { display: flex; gap: 9px; align-items: center; font-size: 12px; letter-spacing: 1px; }
+.vrp-web-link { display: flex; align-items: center; gap: 8px; font-size: 13px; min-height: 44px; padding: 0 16px; border: 1px solid #71897e66; border-radius: 30px; }
+.vrp-stage { min-height: calc(100% - 150px); display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 8px 28px 28px; }
+.vrp-stage-label { display: flex; align-items: center; gap: 9px; margin: 0 0 20px; color: #51695d; font-size: 12px; letter-spacing: 3px; }
+.vrp-stage-label > span { width: 5px; height: 5px; background: #658c78; border-radius: 50%; }
+.vrp-panel { width: min(800px, 100%); border: 1px solid #6e888077; border-radius: 30px; padding: 29px 38px 0; background: linear-gradient(135deg, #213b3e, #14292f 75%); box-shadow: 0 40px 90px #213e454a, 0 6px 15px #213e4522, inset 0 1px 0 #ebfff511; }
+.vrp-panel-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 31px; }
+.vrp-panel-brand { display: flex; align-items: center; gap: 10px; color: #bdd8cc; font-size: 12px; letter-spacing: 1.5px; }
+.vrp-panel-brand b { font-weight: 400; color: #7daca1; }
+.vrp-mode { display: flex; align-items: center; gap: 7px; font-size: 12px; color: #bdcfca; }
+.vrp-mode i { height: 6px; width: 6px; border-radius: 50%; background: #adc8ba; }
+.vrp-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.vrp-overline { color: #a6c1b7; font-size: 11px; letter-spacing: 2px; margin-bottom: 9px !important; }
+.vrp-heading-row h1 { font-size: clamp(25px, 3vw, 34px); font-weight: 550; letter-spacing: 1px; line-height: 1.4; }
+.vr-preview .vrp-back { display: grid; place-items: center; min-width: 64px; height: 64px; border-radius: 50%; background: transparent; }
+.vrp-content { min-height: 355px; padding: 21px 0 17px; }
+.vrp-description { font-size: 15px; line-height: 1.7; color: #b8cdc5; margin: 0 0 24px !important; }
+.vr-preview .vrp-primary, .vr-preview .vrp-start { color: #153b34; background: var(--vrp-mint); border-color: #c5f5e5; }
+.vr-preview .vrp-primary:hover, .vr-preview .vrp-start:hover { background: #d2fff0; color: #133d31; }
+.vrp-start { min-height: 126px; display: flex; align-items: center; gap: 23px; width: 100%; padding: 20px 29px; text-align: left; }
+.vrp-start > svg:last-child { margin-left: auto; }
+.vrp-action-icon { width: 62px; height: 62px; display: grid; place-items: center; border: 1px solid #517b6640; border-radius: 50%; }
+.vrp-start strong { display: block; font-size: 28px; font-weight: 600; }
+.vrp-start small { display: block; font-size: 14px; margin-top: 6px; color: #3d685b; }
+.vrp-room-choice { display: flex; align-items: center; gap: 20px; width: 100%; min-height: 91px; padding: 15px 29px; margin-top: 16px; text-align: left; }
+.vrp-room-choice > span { font-size: 23px; font-weight: 550; }
+.vrp-room-choice > small { color: #afc7bd; font-size: 14px; margin-left: auto; }
+.vrp-room-choice > svg:last-child { margin-left: auto; }
+.vrp-quiet-note { color: #9cb5aa; font-size: 13px; text-align: center; margin: 23px 0 0 !important; }
+.vrp-panel-footer { min-height: 66px; display: flex; gap: 16px; align-items: center; justify-content: space-between; border-top: 1px solid #698b7e38; }
+.vrp-notice { display: flex; align-items: center; gap: 9px; color: #c2ddcf; font-size: 13px; line-height: 1.5; min-width: 0; }
+.vrp-notice svg { flex-shrink: 0; }
+.vrp-local-label { font-size: 11px; white-space: nowrap; color: #94afa3; }
+.vrp-input-guide { display: flex; align-items: center; gap: 25px; margin-top: 25px; color: #4d655b; font-size: 12px; flex-wrap: wrap; justify-content: center; }
+.vrp-input-guide > span { display: flex; align-items: center; gap: 7px; }
+.vrp-input-guide kbd { font: inherit; border: 1px solid #84998b66; border-radius: 5px; padding: 2px 6px; }
+.vrp-preview-footer { display: flex; justify-content: space-between; gap: 16px; min-height: 60px; align-items: center; padding: 15px 4.2%; color: #4d655a; font-size: 11px; }
+.vrp-preview-footer > span:first-child { letter-spacing: 2px; }
+.vrp-preview-footer b { font-weight: 500; margin-left: 10px; }
+.vrp-room-summary { display: flex; justify-content: space-between; gap: 15px; color: #b8d1c5; font-size: 15px; margin: 0 0 21px; }
+.vrp-room-summary span { display: flex; gap: 8px; align-items: center; }
+.vrp-continue { min-height: 89px; width: 100%; display: flex; gap: 16px; align-items: center; padding: 18px 25px; text-align: left; }
+.vrp-continue > span { font-size: 24px; font-weight: 600; }
+.vrp-continue > small { margin-left: auto; font-size: 13px; color: #3d685b; }
+.vrp-continue > svg:last-child { margin-left: auto; }
+.vrp-action-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 17px; }
+.vrp-action-grid button { min-height: 130px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 17px; }
+.vrp-action-grid strong { font-size: 20px; font-weight: 500; }
+.vr-preview .vrp-leave { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 13px auto 0; min-height: 57px; padding: 0 24px; background: transparent; border-color: transparent; color: #b8cdc3; font-size: 14px; }
+.vrp-list { display: grid; gap: 12px; }
+.vrp-list button { min-height: 90px; width: 100%; display: flex; align-items: center; text-align: left; gap: 19px; padding: 15px 23px; }
+.vrp-list button > svg:last-child { margin-left: auto; flex-shrink: 0; }
+.vrp-list-icon { color: #b8dacb; min-width: 32px; display: grid; place-items: center; }
+.vrp-list strong { display: block; font-size: 21px; font-weight: 550; }
+.vrp-list small { display: block; color: #b1c8bd; font-size: 13px; margin-top: 5px; }
+.vrp-pagination { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 18px; }
+.vrp-pagination button { display: flex; align-items: center; justify-content: center; min-height: 62px; padding: 12px 22px; gap: 9px; font-size: 15px; }
+.vrp-pagination > span { color: #bad1c5; font-size: 15px; }
+.vrp-sub-status { display: flex; justify-content: center; gap: 8px; color: #b8d1c5; font-size: 14px; margin-top: 24px; }
+.vrp-load-preview { display: flex; flex-direction: column; align-items: center; gap: 13px; padding: 20px; color: #d1ebde; }
+.vrp-load-preview strong { font-size: 27px; font-weight: 500; }
+.vrp-load-preview span { font-size: 15px; color: #b3cdbf; }
+.vrp-load-warning { text-align: center; color: #d3dccc; line-height: 1.8; font-size: 17px; }
+.vrp-confirm-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; margin-top: 29px; }
+.vrp-confirm-actions button { min-height: 87px; font-size: 21px; display: flex; justify-content: center; align-items: center; gap: 12px; }
+.vrp-closed { width: min(800px, 100%); min-height: 540px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 23px; color: #244b3d; text-align: center; }
+.vrp-closed h1 { font-size: 42px; font-weight: 500; }
+.vrp-closed p { color: #526c5e; font-size: 14px; line-height: 1.7; }
+.vrp-closed button { display: flex; align-items: center; justify-content: center; gap: 14px; min-width: 260px; min-height: 80px; font-size: 22px; box-shadow: 0 10px 30px #496b5b22; }
+.vrp-closed button > span { font-size: 14px; border: 1px solid #4f766055; border-radius: 5px; padding: 3px 6px; margin-left: 15px; }
+@media (max-width: 700px) {
+  .vrp-preview-bar { padding: 14px 20px; min-height: 78px; }
+  .vrp-version { display: none; }
+  .vrp-stage { padding: 15px 16px 25px; }
+  .vrp-panel { padding: 25px 23px 0; border-radius: 24px; }
+  .vrp-content { min-height: 345px; }
+  .vrp-stage-label { font-size: 10px; letter-spacing: 1px; }
+  .vrp-room-choice small, .vrp-continue small { display: none; }
+  .vrp-preview-footer { flex-direction: column; gap: 9px; text-align: center; }
+  .vrp-room-summary { font-size: 13px; }
+  .vrp-input-guide { gap: 12px 18px; font-size: 11px; }
+  .vrp-list button { padding: 15px; gap: 12px; }
+  .vrp-list strong { font-size: 19px; }
+  .vrp-list small { font-size: 11px; }
+}
+@media (max-width: 440px) {
+  .vrp-brand { font-size: 15px; gap: 7px; }
+  .vrp-web-link { padding: 0 10px; font-size: 12px; }
+  .vrp-panel { padding: 22px 17px 0; }
+  .vrp-panel-brand { font-size: 10px; letter-spacing: .5px; gap: 7px; }
+  .vrp-mode { font-size: 10px; }
+  .vrp-heading-row { gap: 10px; }
+  .vrp-heading-row h1 { font-size: 23px; }
+  .vr-preview .vrp-back { min-width: 52px; height: 52px; }
+  .vrp-overline { font-size: 9px; letter-spacing: .8px; }
+  .vrp-description { font-size: 13px; }
+  .vrp-start { padding: 20px; gap: 14px; }
+  .vrp-action-icon { width: 42px; height: 42px; }
+  .vrp-action-icon svg { width: 20px; }
+  .vrp-start strong { font-size: 24px; }
+  .vrp-start small { font-size: 12px; }
+  .vrp-room-choice { padding: 15px 22px; }
+  .vrp-quiet-note { font-size: 11px; }
+  .vrp-notice { font-size: 11px; }
+  .vrp-local-label { display: none; }
+  .vrp-action-grid { gap: 8px; }
+  .vrp-action-grid strong { font-size: 15px; }
+  .vrp-action-grid button { min-height: 117px; }
+  .vrp-pagination button { padding: 10px 12px; font-size: 13px; }
+  .vrp-confirm-actions { gap: 10px; }
+  .vrp-confirm-actions button { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .vr-preview button { transition: none; } }

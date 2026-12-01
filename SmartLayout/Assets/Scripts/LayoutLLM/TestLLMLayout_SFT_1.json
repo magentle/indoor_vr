@@ -1,0 +1,116 @@
+﻿{
+  "room_information": {
+    "room_size": [
+      1,
+      2,
+      3
+    ]
+  },
+  "prompt": "Design my bedroom with following layout: This spacious layout includes a queen-sized bed positioned, a vanity table and stool set against the adjacent wall. A comfortable reading chair and floor lamp are placed in one corner, creating a cozy reading nook.",
+  "objects_in_room": [
+    {
+      "object_name": "queen-sized bed",
+      "object_information": {
+        "super_category": "Bed",
+        "category": "Single bed",
+        "style": "Modern",
+        "themes": "",
+        "material": "Solid Wood",
+        "theme": "Wooden Vertical Texture"
+      },
+      "bb_box": [],
+      "position": [
+        -0.05,
+        0.0,
+        0.14
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "814056ef-5c62-4274-8dab-8523a82493a9"
+    },
+    {
+      "object_name": "vanity table",
+      "object_information": {
+        "super_category": "Table",
+        "category": "Dressing Table",
+        "style": "Light Luxury",
+        "themes": "",
+        "material": "Marble",
+        "theme": "Gold Foil"
+      },
+      "bb_box": [],
+      "position": [
+        0.61,
+        0.0,
+        -0.46
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "e1ffad37-d420-4a79-a034-0a8e2ac787cd"
+    },
+    {
+      "object_name": "stool",
+      "object_information": {
+        "super_category": "Pier/Stool",
+        "category": "Footstool / Sofastool / Bed End Stool / Stool",
+        "style": "Modern",
+        "themes": "",
+        "material": "Metal",
+        "theme": "Lines"
+      },
+      "bb_box": [],
+      "position": [
+        -0.19,
+        0.0,
+        -1.0
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "b5d2e954-516d-4e2a-b1a5-ff4687e211c9"
+    },
+    {
+      "object_name": "reading chair",
+      "object_information": {
+        "super_category": "Chair",
+        "category": "Lounge Chair / Cafe Chair / Office Chair",
+        "style": "Nordic",
+        "themes": "",
+        "material": "Cloth",
+        "theme": "Soft Case"
+      },
+      "bb_box": [],
+      "position": [
+        -0.17,
+        0.0,
+        -0.45
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "53fbc88a-2ad9-42ce-a78f-568cca0f8ce8"
+    },
+    {
+      "object_name": "floor lamp",
+      "object_information": {
+        "super_category": "Lighting",
+        "category": "Floor Lamp",
+        "style": "Industrial",
+        "themes": "",
+        "material": "Metal",
+        "theme": "Wrought Iron"
+      },
+      "bb_box": [],
+      "position": [
+        -0.18,
+        0.9,
+        -0.43
+      ],
+      "rotation": "+z",
+      "scale": [],
+      "model_id": "ab218942-ab44-4edb-b992-f165b5354d93"
+    }
+  ],
+  "adjacency": {
+    "object_name": "<this is a string array,each string value is furniture's name>",
+    "adjacency_matrix": "<This is an adjacency matrix for a two-dimensional array. Please fill this adjacency matrix with prompt and furniture, where adjacent is 1 and non adjacent is 0>"
+  }
+}
